@@ -28,8 +28,7 @@ CHRP-15 : Mettre à jour la documentation du projet
 ## 2. Création et nommage de la branche  
 **Objectif :** Développer la fonctionnalité, corriger un bug ou effectuer une tâche de manière isolée.
 
-**Nommage :** Le nom de la branche reprend l’identifiant de l’issue (en anglais, sans espaces ni deux-points), suivi d’un suffixe décrivant la tâche, en minuscules avec tirets.  
-Un préfixe type (feature/, bugfix/, task/) est optionnel mais recommandé.
+**Nommage :** Le nom de la branche reprend l’identifiant de l’issue (en anglais, sans espaces ni deux-points), suivi d’un suffixe décrivant la tâche, en minuscules avec tirets. Un préfixe type (feature/, bugfix/, task/) est optionnel mais recommandé.
 
 - **Format :**
 
