@@ -12,7 +12,7 @@ La majorité de la documentation se trouve dans le dossier [`docs/`](https://git
 
 ## Documentation Wiki
 
-- [Workflow de gestion des Issues](./Workflow-de-gestion-des-Issues)  
+- [Workflow de gestion des Issues](./Issues)  
   Guide officiel pour la création, la gestion et la fusion des Issues, Branches et Pull Requests.
 
 ---
