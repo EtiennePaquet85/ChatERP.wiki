@@ -34,7 +34,7 @@ Un préfixe type (feature/, bugfix/, task/) est optionnel mais recommandé.
 - **Format :**
 
 ~~~
-CHRP-<numéro>-<type>-<description-courte>
+CHRP-<numéro>-<description-courte>
 ~~~
 
 - **Exemples :**
