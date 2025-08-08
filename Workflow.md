@@ -40,9 +40,9 @@ CHRP-<numéro>-<type>-<description-courte>
 - **Exemples :**
 
 ~~~
-CHRP-8-feature-authentication-flow
-CHRP-42-bugfix-login-crash
-CHRP-15-task-update-doc
+CHRP-8-authentication-flow
+CHRP-42-login-crash
+CHRP-15-update-doc
 ~~~
 
 - **Avec préfixe optionnel :**
