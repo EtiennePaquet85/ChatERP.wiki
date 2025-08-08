@@ -5,13 +5,13 @@
 
 **Nommage :** Utiliser un format clair et structuré pour faciliter le suivi et la traçabilité des demandes. Ce format doit être utilisé comme titre de l’issue, sans crochets, avec un espace avant et après les deux-points.
 
-**Format :**
+- **Format :**
 
 ~~~
 CHRP-<numéro> : Résumé clair et concis en français
 ~~~
 
-**Exemples :**
+- **Exemples :**
 
 ~~~
 CHRP-8 : Implémenter le flux d’authentification utilisateur
@@ -31,13 +31,13 @@ CHRP-15 : Mettre à jour la documentation du projet
 **Nommage :** Le nom de la branche reprend l’identifiant de l’issue (en anglais, sans espaces ni deux-points), suivi d’un suffixe décrivant la tâche, en minuscules avec tirets.  
 Un préfixe type (feature/, bugfix/, task/) est optionnel mais recommandé.
 
-**Format :**
+- **Format :**
 
 ~~~
 CHRP-<numéro>-<type>-<description-courte>
 ~~~
 
-**Exemples :**
+- **Exemples :**
 
 ~~~
 CHRP-8-feature-authentication-flow
@@ -45,7 +45,7 @@ CHRP-42-bugfix-login-crash
 CHRP-15-task-update-doc
 ~~~
 
-**Avec préfixe optionnel :**
+- **Avec préfixe optionnel :**
 
 ~~~
 feature/CHRP-8-authentication-flow
@@ -58,13 +58,13 @@ task/CHRP-15-update-doc
 ## 3. Travail sur la branche  
 **Nommage :** Rédiger les messages de commit en anglais, en décrivant uniquement la modification effectuée, sans l’ID de l’issue.
 
-**Format :**
+- **Format :**
 
 ~~~
 git commit -m "<résumé descriptif court en anglais>"
 ~~~
 
-**Exemples :**
+- **Exemples :**
 
 ~~~
 git commit -m "Implement user authentication flow"
@@ -72,7 +72,7 @@ git commit -m "Fix login crash on invalid input"
 git commit -m "Update project documentation"
 ~~~
 
-**Avec ID optionnel :**  
+- **Avec ID optionnel :**  
 Il est possible, si nécessaire, d’inclure l’ID de l’issue au début du message, entre crochets, pour faciliter le suivi dans certains outils d’intégration.
 
 ~~~
@@ -87,13 +87,13 @@ Pousser ensuite la branche vers le dépôt distant.
 ## 4. Création de la Pull Request (PR)
 **Nommage :** Utiliser un format avec crochets autour de l’identifiant, en anglais, pour différencier la PR de l’issue et faciliter la reconnaissance.
 
-**Format :**
+- **Format :**
 
 ~~~
 [CHRP-<numéro>] : Résumé clair et concis (en anglais)
 ~~~
 
-**Exemples :**
+- **Exemples :**
 
 ~~~
 [CHRP-8] : Implement user authentication flow
