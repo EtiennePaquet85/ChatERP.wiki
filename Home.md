@@ -21,7 +21,8 @@ La majorité de la documentation se trouve dans le dossier [`docs/`](https://git
 
 - [Dépôt GitHub ChatERP](https://github.com/EtiennePaquet85/ChatERP)
 - [Issues](https://github.com/EtiennePaquet85/ChatERP/issues)
-- [Discussions](https://github.com/EtiennePaquet85/ChatERP/discussions)
+- [Pull Requests](https://github.com/EtiennePaquet85/ChatERP/pulls)
+- [Kanban (Projects)](https://github.com/EtiennePaquet85/ChatERP/projects)
 
 ---
 
