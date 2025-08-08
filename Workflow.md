@@ -78,6 +78,7 @@ Il est possible, si nécessaire, d’inclure l’ID de l’issue au début du me
 ~~~
 git commit -m "CHRP-8 : Implement user authentication flow"
 git commit -m "CHRP-42 : Fix login crash on invalid input"
+git commit -m "CHRP-15 : Update project documentation"
 ~~~
 
 Pousser ensuite la branche vers le dépôt distant.
