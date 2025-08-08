@@ -8,13 +8,13 @@
 - **Format :**
 
 ~~~
-CHRP-<numéro> : Résumé clair et concis en français
+CHRP-<numéro> : <Résumé descriptif court en français>
 ~~~
 
 - **Exemples :**
 
 ~~~
-CHRP-8 : Implémenter le flux d’authentification utilisateur
+CHRP-8 : Ajouter le flux d’authentification utilisateur
 CHRP-42 : Corriger l'erreur à la connexion sur saisie invalide
 CHRP-15 : Mettre à jour la documentation du projet
 ~~~
@@ -67,18 +67,18 @@ git commit -m "<résumé descriptif court en anglais>"
 - **Exemples :**
 
 ~~~
-git commit -m "Implement user authentication flow"
-git commit -m "Fix login crash on invalid input"
-git commit -m "Update project documentation"
+git commit -m "add user authentication flow"
+git commit -m "fix login crash on invalid input"
+git commit -m "update project documentation"
 ~~~
 
 - **Avec ID optionnel :**  
 Il est possible, si nécessaire, d’inclure l’ID de l’issue au début du message, entre crochets, pour faciliter le suivi dans certains outils d’intégration.
 
 ~~~
-git commit -m "CHRP-8 : Implement user authentication flow"
-git commit -m "CHRP-42 : Fix login crash on invalid input"
-git commit -m "CHRP-15 : Update project documentation"
+git commit -m "CHRP-8 : add user authentication flow"
+git commit -m "CHRP-42 : fix login crash on invalid input"
+git commit -m "CHRP-15 : update project documentation"
 ~~~
 
 Pousser ensuite la branche vers le dépôt distant.
@@ -97,9 +97,9 @@ Pousser ensuite la branche vers le dépôt distant.
 - **Exemples :**
 
 ~~~
-[CHRP-8] : Implement user authentication flow
-[CHRP-42] : Fix login crash on invalid input
-[CHRP-15] : Update project documentation
+[CHRP-8] : add user authentication flow
+[CHRP-42] : fix login crash on invalid input
+[CHRP-15] : update project documentation
 ~~~
 
 **Description :**  
@@ -140,13 +140,13 @@ git push origin --delete feature/CHRP-8-authentication-flow
 ## Résumé visuel du workflow
 
 ~~~
-Issue créée (CHRP-8 : Implémenter le flux d’authentification utilisateur)
+Issue créée (CHRP-8 : Ajouter le flux d’authentification utilisateur)
        ↓
 Branche créée (feature/CHRP-8-authentication-flow)
        ↓
-Travail + commits ("Implement user authentication flow")
+Travail + commits ("add user authentication flow")
        ↓
-PR ouverte ("[CHRP-8] : Implement user authentication flow")
+PR ouverte ("[CHRP-8] : add user authentication flow")
        ↓
 Revue, validation, fusion
        ↓
