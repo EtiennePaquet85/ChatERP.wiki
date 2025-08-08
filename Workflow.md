@@ -91,7 +91,7 @@ Pousser ensuite la branche vers le dépôt distant.
 - **Format :**
 
 ~~~
-[CHRP-<numéro>] : Résumé clair et concis (en anglais)
+[CHRP-<numéro>] : <résumé descriptif court en anglais>
 ~~~
 
 - **Exemples :**
