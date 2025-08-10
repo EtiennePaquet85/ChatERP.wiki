@@ -13,12 +13,13 @@ Le template **Bug Report** doit être utilisé pour signaler un problème dans l
 ### Catégories de Bug
 
 | Catégorie       | Description                                                     | Exemple                                      |
-|-----------------|----------------------------------------------------------------|----------------------------------------------|
-| **Cosmetic**    | Problème d’apparence ou d’interface, sans impact fonctionnel.  | Mauvais alignement d’un bouton.               |
-| **Crash**       | Problème critique provoquant une fermeture ou un arrêt brutal. | L’application se ferme soudainement au démarrage. |
-| **Error**       | Comportement erroné ou bug fonctionnel sans crash.             | Calcul incorrect dans un rapport.             |
+|-----------------|-----------------------------------------------------------------|----------------------------------------------|
+| **Cosmetic**    | Problème d’apparence ou d’interface, sans impact fonctionnel.   | Mauvais alignement d’un bouton.              |
+| **Crash**       | Problème critique provoquant une fermeture ou un arrêt brutal.  | L’application se ferme soudainement au démarrage. |
+| **Error**       | Comportement erroné ou bug fonctionnel sans crash.              | Calcul incorrect dans un rapport.            |
+| **Other**       | Bugs généraux non couverts par d'autres catégories spécifiques. | Comportement inattendu non classifiable.     |
 | **Performance** | Problème affectant les performances ou la réactivité du système.| Temps de réponse trop long sur une requête.  |
-| **Security**    | Vulnérabilité ou faille de sécurité détectée.                  | Injection SQL possible via un champ formulaire.|
+| **Security**    | Vulnérabilité ou faille de sécurité détectée.                   | Injection SQL possible via un champ formulaire. |
 
 ---
 
@@ -29,12 +30,13 @@ Le template **Feature Request** est destiné à proposer de nouvelles fonctionna
 ### Catégories de Feature
 
 | Catégorie          | Description                                                | Exemple                                      |
-|--------------------|-----------------------------------------------------------|----------------------------------------------|
-| **Fonctionality**   | Ajout ou amélioration majeure d’une fonctionnalité.       | Ajout d’un module de gestion des congés.     |
-| **Integration**     | Ajout ou amélioration des intégrations externes ou API.    | Connexion avec un service tiers (ex: API).   |
-| **Script**          | Scripts ou automatisations liées au projet.                | Script de migration de données.               |
-| **Test**            | Ajout ou amélioration des tests automatisés.               | Nouveau test unitaire pour une fonction.     |
-| **UX/UI**           | Amélioration de l’expérience utilisateur ou de l’interface.| Refonte du formulaire d’entrée utilisateur.  |
+|--------------------|------------------------------------------------------------|----------------------------------------------|
+| **Fonctionality**  | Ajout ou amélioration majeure d’une fonctionnalité.        | Ajout d’un module de gestion des congés.     |
+| **Infrastructure** | Changements liés à l’infrastructure, déploiement, CI/CD.   | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
+| **Integration**    | Ajout ou amélioration des intégrations externes ou API.    | Connexion avec un service tiers (ex: API).   |
+| **Other**          | Nouvelles fonctionnalités générales non couvertes ailleurs.| Idée de fonctionnalité hors des catégories définies. |
+| **Test**           | Ajout ou amélioration des tests automatisés.               | Nouveau test unitaire pour une fonction.     |
+| **UX/UI**          | Amélioration de l’expérience utilisateur ou de l’interface.| Refonte du formulaire d’entrée utilisateur.  |
 
 ---
 
@@ -49,7 +51,8 @@ Le template **Task Record** doit être utilisé pour des tâches diverses liées
 | **Cleanup**        | Nettoyage, suppression de code ou fichiers obsolètes.           | Suppression de fichiers inutilisés ou refactoring léger.      |
 | **Config**         | Modifications de configuration technique ou infrastructure.     | Mise à jour du fichier `.gitignore` ou Docker Compose.        |
 | **Documentation**  | Rédaction, mise à jour ou correction de la documentation.       | Mise à jour du fichier `README.md`, de procédures ou guides.  |
-| **Infrastructure** | Changements liés à l’infrastructure, déploiement, CI/CD, etc.   | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
+| **Other**          | Tâches générales non couvertes par d’autres catégories.         | Organisation de fichiers divers.                              |
+| **Script**         | Scripts ou automatisations liées au projet.                     | Script de migration de données.                               |
 | **Workflow**       | Modifications des processus, automatisation, templates, règles. | Mise à jour des templates ou du fichier `CODEOWNERS`.         |
 
 ---
@@ -58,23 +61,26 @@ Le template **Task Record** doit être utilisé pour des tâches diverses liées
 
 Chaque combinaison **Type - Catégorie** possède un label GitHub attitré, qui doit être ajouté à l’issue ou à la pull request pour faciliter la classification et le suivi.
 
-| Type      | Catégorie          | Label GitHub            |
-|-----------|--------------------|------------------------|
-| Bug       | Cosmetic           | `bug-cosmetic`         |
-| Bug       | Crash              | `bug-crash`            |
-| Bug       | Error              | `bug-error`            |
-| Bug       | Performance        | `bug-performance`      |
-| Bug       | Security           | `bug-security`         |
-| Feature   | Fonctionality      | `feature-fonctionality`|
-| Feature   | Integration        | `feature-integration`  |
-| Feature   | Script             | `feature-script`       |
-| Feature   | Test               | `feature-test`         |
-| Feature   | UX/UI              | `feature-ux/ui`        |
-| Task      | Cleanup            | `task-cleanup`         |
-| Task      | Config             | `task-config`          |
-| Task      | Documentation      | `task-documentation`   |
-| Task      | Infrastructure     | `task-infrastructure`  |
-| Task      | Workflow           | `task-workflow`        |
+| Type      | Catégorie          | Label GitHub              |
+|-----------|--------------------|---------------------------|
+| Bug       | Cosmetic           | `bug-cosmetic`            |
+| Bug       | Crash              | `bug-crash`               |
+| Bug       | Error              | `bug-error`               |
+| Bug       | Other              | `bug-other`               |
+| Bug       | Performance        | `bug-performance`         |
+| Bug       | Security           | `bug-security`            |
+| Feature   | Fonctionality      | `feature-fonctionality`   |
+| Feature   | Infrastructure     | `feature-infrastructure`  |
+| Feature   | Integration        | `feature-integration`     |
+| Feature   | Other              | `feature-other`           |
+| Feature   | Test               | `feature-test`            |
+| Feature   | UX/UI              | `feature-ux/ui`           |
+| Task      | Cleanup            | `task-cleanup`            |
+| Task      | Config             | `task-config`             |
+| Task      | Documentation      | `task-documentation`      |
+| Task      | Other              | `task-other`              |
+| Task      | Script             | `task-script`             |
+| Task      | Workflow           | `task-workflow`           |
 
 ---
 
