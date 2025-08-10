@@ -49,7 +49,7 @@ Le template **Task Record** doit être utilisé pour des tâches diverses liées
 | Catégorie          | Description                                                     | Exemple                                                       |
 |--------------------|-----------------------------------------------------------------|---------------------------------------------------------------|
 | **Cleanup**        | Nettoyage, suppression de code ou fichiers obsolètes.           | Suppression de fichiers inutilisés ou refactoring léger.      |
-| **Config**         | Modifications de configuration technique ou infrastructure.     | Mise à jour du fichier `.gitignore` ou Docker Compose.        |
+| **Config**         | Modifications de configuration technique ou environnementale.   | Mise à jour du fichier `.gitignore` ou Docker Compose.        |
 | **Documentation**  | Rédaction, mise à jour ou correction de la documentation.       | Mise à jour du fichier `README.md`, de procédures ou guides.  |
 | **Other**          | Tâches générales non couvertes par d’autres catégories.         | Organisation de fichiers divers.                              |
 | **Script**         | Scripts ou automatisations liées au projet.                     | Script de migration de données.                               |
