@@ -1,4 +1,4 @@
-# Templates d’Issues — Guide de choix du template et des catégories
+# Templates de création des Issues
 
 Cette page explique les différents templates d’issues disponibles dans ChatERP ainsi que les catégories associées à chaque template.
 
