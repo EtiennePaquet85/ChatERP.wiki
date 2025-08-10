@@ -12,7 +12,7 @@ La majorité de la documentation se trouve dans le dossier [`docs/`](https://git
 
 ## Documentation Wiki
 
-- [Templates d’Issues](./Templates)  
+- [Templates de création des Issues](./Templates)  
   Guide détaillé pour choisir le bon template et la bonne catégorie d’issue.
 
 - [Workflow de gestion des Issues](./Workflow)  
