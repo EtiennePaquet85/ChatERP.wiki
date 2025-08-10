@@ -60,21 +60,21 @@ Chaque combinaison **Type - Catégorie** possède un label GitHub attitré, qui 
 
 | Type      | Catégorie          | Label GitHub            |
 |-----------|--------------------|------------------------|
-| Bug       | Cosmetic           | `Bug-Cosmetic`         |
-| Bug       | Crash              | `Bug-Crash`            |
-| Bug       | Error              | `Bug-Error`            |
-| Bug       | Performance        | `Bug-Performance`      |
-| Bug       | Security           | `Bug-Security`         |
-| Feature   | Fonctionality      | `Feature-Fonctionality`|
-| Feature   | Integration        | `Feature-Integration`  |
-| Feature   | Script             | `Feature-Script`       |
-| Feature   | Test               | `Feature-Test`         |
-| Feature   | UX/UI              | `Feature-UX/UI`        |
-| Task      | Cleanup            | `Task-Cleanup`         |
-| Task      | Config             | `Task-Config`          |
-| Task      | Documentation      | `Task-Documentation`   |
-| Task      | Infrastructure     | `Task-Infrastructure`  |
-| Task      | Workflow           | `Task-Workflow`        |
+| Bug       | Cosmetic           | `bug-cosmetic`         |
+| Bug       | Crash              | `bug-crash`            |
+| Bug       | Error              | `bug-error`            |
+| Bug       | Performance        | `bug-performance`      |
+| Bug       | Security           | `bug-security`         |
+| Feature   | Fonctionality      | `feature-fonctionality`|
+| Feature   | Integration        | `feature-integration`  |
+| Feature   | Script             | `feature-script`       |
+| Feature   | Test               | `feature-test`         |
+| Feature   | UX/UI              | `feature-ux/ui`        |
+| Task      | Cleanup            | `task-cleanup`         |
+| Task      | Config             | `task-config`          |
+| Task      | Documentation      | `task-documentation`   |
+| Task      | Infrastructure     | `task-infrastructure`  |
+| Task      | Workflow           | `task-workflow`        |
 
 ---
 
