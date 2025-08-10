@@ -31,7 +31,7 @@ Le template **Feature Request** est destiné à proposer de nouvelles fonctionna
 
 | Catégorie          | Description                                                | Exemple                                      |
 |--------------------|------------------------------------------------------------|----------------------------------------------|
-| **functionality**  | Ajout ou amélioration majeure d’une fonctionnalité.        | Ajout d’un module de gestion des congés.     |
+| **Functionality**  | Ajout ou amélioration majeure d’une fonctionnalité.        | Ajout d’un module de gestion des congés.     |
 | **Infrastructure** | Changements liés à l’infrastructure, déploiement, CI/CD.   | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
 | **Integration**    | Ajout ou amélioration des intégrations externes ou API.    | Connexion avec un service tiers (ex: API).   |
 | **Interface**      | Amélioration de l’expérience utilisateur ou de l’interface.| Refonte du formulaire d’entrée utilisateur.  |
