@@ -32,11 +32,11 @@ Le template **Feature Request** est destiné à proposer de nouvelles fonctionna
 | **Catégorie**        | Description                                                | Exemple                                      |
 |----------------------|------------------------------------------------------------|----------------------------------------------|
 | **Compatibility**    | Support ou amélioration de la compatibilité avec plateformes, navigateurs, versions, appareils. | Adaptation à un nouveau navigateur ou OS.    |
-| **Functionality**     | Ajout ou amélioration majeure d’une fonctionnalité.        | Ajout d’un module de gestion des congés.     |
+| **Functionality**    | Ajout ou amélioration majeure d’une fonctionnalité.        | Ajout d’un module de gestion des congés.     |
 | **Infrastructure**   | Changements liés à l’infrastructure, déploiement, CI/CD.   | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
 | **Interface**        | Amélioration de l’expérience utilisateur ou de l’interface.| Refonte du formulaire d’entrée utilisateur.  |
 | **Other**            | Nouvelles fonctionnalités générales non couvertes ailleurs.| Idée de fonctionnalité hors des catégories définies. |
-| **Optimization**     | Amélioration des processus ou de la performance fonctionnelle| Optimisation du temps de chargement d’une page |
+| **Optimization**     | Amélioration des processus ou de la performance fonctionnelle| Optimisation du temps de chargement d’une page. |
 
 ---
 
@@ -63,14 +63,14 @@ Le template **Test Review** est utilisé pour les demandes liées à la qualité
 
 ### Catégories de Test
 
-| **Catégorie**    | Description                                           | Exemple                                               |
-|------------------|-------------------------------------------------------|-------------------------------------------------------|
-| **Automation**   | Mise en place ou amélioration des automatismes de tests | Automatisation des suites de tests, CI des tests       |
-| **Framework**    | Mise en place ou mise à jour d’outils tests            | Intégration Vitest, Jest, NUnit, pytest                |
-| **Integration**  | Tests d’intégration entre composants                   | Test API + base de données                              |
-| **Other**        | Autres demandes liées aux tests                         | Stabilisation des tests intermittents                  |
-| **System**       | Tests système ou bout en bout intégrés                 | Scénario complet dans l’interface utilisateur         |
-| **Unit**         | Tests unitaires sur fonctions ou classes              | Tests sur la validation d'un modèle                    |
+| **Catégorie**   | Description                                                           | Exemple                                                    |
+|-----------------|-----------------------------------------------------------------------|------------------------------------------------------------|
+| **Automation**  | Mise en place ou amélioration des automatismes de tests               | Automatisation des suites de tests, CI des tests.          |
+| **Integration** | Tests d’intégration entre composants, contribuant à la couverture     | Test API + base de données.                                |
+| **Maintenance** | Maintenance des tests automatisés                                     | Correction de tests cassés, suppression de tests obsolètes.|
+| **Other**       | Autres demandes liées aux tests                                       | Stabilisation des tests intermittents.                     |
+| **System**      | Tests système ou bout en bout intégrés                                | Scénario complet dans l’interface utilisateur.             |
+| **Unit**        | Tests unitaires sur fonctions ou classes, contribuant à la couverture | Tests sur la validation d'un modèle.                       |
 
 ---
 
@@ -99,8 +99,8 @@ Chaque combinaison **Type** - **Catégorie** possède un label GitHub attitré, 
 | **Task**      | **Script**             | `task-script`              |
 | **Task**      | **Workflow**           | `task-workflow`            |
 | **Test**      | **Automation**         | `test-automation`          |
-| **Test**      | **Framework**          | `test-framework`           |
 | **Test**      | **Integration**        | `test-integration`         |
+| **Test**      | **Maintenance**        | `test-maintenance`         |
 | **Test**      | **Other**              | `test-other`               |
 | **Test**      | **System**             | `test-system`              |
 | **Test**      | **Unit**               | `test-unit`                |
@@ -110,6 +110,6 @@ Chaque combinaison **Type** - **Catégorie** possède un label GitHub attitré, 
 ## 6. Conseils pour bien utiliser les templates
 
 * Choisissez le template correspondant au type général de votre demande (**Bug**, **Feature**, **Task**, **Test**).  
-* Sélectionnez la catégorie qui décrit le mieux la nature de votre issue ou demande.  
+* Sélectionnez la catégorie qui décrit le mieux la nature de votre situation (si aucune ne convient, choisir **Other**).  
 * Remplissez soigneusement toutes les sections du template pour fournir un maximum de détails.  
-* Ajoutez un seul label correspondant pour faciliter le tri et le traitement.
+* Ajoutez un seul label correspondant à votre demande pour faciliter le tri et le traitement.
