@@ -29,14 +29,14 @@ Le template **Feature Request** est destiné à proposer de nouvelles fonctionna
 
 ### Catégories de Feature
 
-| **Catégorie**          | Description                                                | Exemple                                      |
-|------------------------|------------------------------------------------------------|----------------------------------------------|
-| **Functionality**       | Ajout ou amélioration majeure d’une fonctionnalité.        | Ajout d’un module de gestion des congés.     |
-| **Infrastructure**     | Changements liés à l’infrastructure, déploiement, CI/CD.   | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
-| **Integration**        | Ajout ou amélioration des intégrations externes ou API.    | Connexion avec un service tiers (ex: API).   |
-| **Interface**          | Amélioration de l’expérience utilisateur ou de l’interface.| Refonte du formulaire d’entrée utilisateur.  |
-| **Other**              | Nouvelles fonctionnalités générales non couvertes ailleurs.| Idée de fonctionnalité hors des catégories définies. |
-| **Workflow**           | Modifications des processus, automatisation, templates, règles. | Mise à jour des templates ou du fichier `CODEOWNERS`. |
+| **Catégorie**        | Description                                                | Exemple                                      |
+|----------------------|------------------------------------------------------------|----------------------------------------------|
+| **Compatibility**    | Support ou amélioration de la compatibilité avec plateformes, navigateurs, versions, appareils. | Adaptation à un nouveau navigateur ou OS.    |
+| **Functionality**     | Ajout ou amélioration majeure d’une fonctionnalité.        | Ajout d’un module de gestion des congés.     |
+| **Infrastructure**   | Changements liés à l’infrastructure, déploiement, CI/CD.   | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
+| **Interface**        | Amélioration de l’expérience utilisateur ou de l’interface.| Refonte du formulaire d’entrée utilisateur.  |
+| **Other**            | Nouvelles fonctionnalités générales non couvertes ailleurs.| Idée de fonctionnalité hors des catégories définies. |
+| **Optimization**     | Amélioration des processus ou de la performance fonctionnelle| Optimisation du temps de chargement d’une page |
 
 ---
 
@@ -46,14 +46,14 @@ Le template **Task Record** doit être utilisé pour des tâches diverses liées
 
 ### Catégories de Task
 
-| **Catégorie**          | Description                                                     | Exemple                                                       |
-|------------------------|-----------------------------------------------------------------|---------------------------------------------------------------|
-| **Cleanup**            | Nettoyage, suppression de code ou fichiers obsolètes.           | Suppression de fichiers inutilisés ou refactoring léger.      |
-| **Config**             | Modifications de configuration technique ou environnementale.   | Mise à jour du fichier `.gitignore` ou Docker Compose.        |
-| **Documentation**      | Rédaction, mise à jour ou correction de la documentation.       | Mise à jour du fichier `README.md`, de procédures ou guides.  |
-| **Other**              | Tâches générales non couvertes par d’autres catégories.         | Organisation de fichiers divers.                              |
-| **Script**             | Scripts ou automatisations liées au projet.                     | Script de migration de données.                               |
-| **Workflow**           | Modifications des processus, automatisation, templates, règles. | Mise à jour des templates ou du fichier `CODEOWNERS`.         |
+| **Catégorie**        | Description                                                     | Exemple                                                       |
+|----------------------|-----------------------------------------------------------------|---------------------------------------------------------------|
+| **Cleanup**          | Nettoyage, suppression de code ou fichiers obsolètes.           | Suppression de fichiers inutilisés ou refactoring léger.      |
+| **Config**           | Modifications de configuration technique ou environnementale.   | Mise à jour du fichier `.gitignore` ou Docker Compose.        |
+| **Documentation**    | Rédaction, mise à jour ou correction de la documentation.       | Mise à jour du fichier `README.md`, de procédures ou guides.  |
+| **Other**            | Tâches générales non couvertes par d’autres catégories.         | Organisation de fichiers divers.                              |
+| **Script**           | Scripts ou automatisations liées au projet.                     | Script de migration de données.                               |
+| **Workflow**         | Modifications des processus, automatisation, templates, règles. | Mise à jour des templates ou du fichier `CODEOWNERS`.         |
 
 ---
 
@@ -65,12 +65,12 @@ Le template **Test Review** est utilisé pour les demandes liées à la qualité
 
 | **Catégorie**    | Description                                           | Exemple                                               |
 |------------------|-------------------------------------------------------|-------------------------------------------------------|
-| **Unit**         | Tests unitaires sur fonctions ou classes              | Tests sur la validation d'un modèle                    |
-| **Integration**  | Tests d’intégration entre composants                   | Test API + base de données                              |
-| **System**       | Tests système ou bout en bout intégrés                 | Scénario complet dans l’interface utilisateur         |
+| **Automation**   | Mise en place ou amélioration des automatismes de tests | Automatisation des suites de tests, CI des tests       |
 | **Framework**    | Mise en place ou mise à jour d’outils tests            | Intégration Vitest, Jest, NUnit, pytest                |
-| **Performance**  | Tests de performance, charge, scalabilité et stress    | Tests de charge sur l’API, mesure du temps de réponse |
+| **Integration**  | Tests d’intégration entre composants                   | Test API + base de données                              |
 | **Other**        | Autres demandes liées aux tests                         | Stabilisation des tests intermittents                  |
+| **System**       | Tests système ou bout en bout intégrés                 | Scénario complet dans l’interface utilisateur         |
+| **Unit**         | Tests unitaires sur fonctions ou classes              | Tests sur la validation d'un modèle                    |
 
 ---
 
@@ -86,24 +86,24 @@ Chaque combinaison **Type** - **Catégorie** possède un label GitHub attitré, 
 | **Bug**       | **Other**              | `bug-other`                |
 | **Bug**       | **Performance**        | `bug-performance`          |
 | **Bug**       | **Security**           | `bug-security`             |
+| **Feature**   | **Compatibility**      | `feature-compatibility`    |
 | **Feature**   | **Functionality**      | `feature-functionality`    |
 | **Feature**   | **Infrastructure**     | `feature-infrastructure`   |
-| **Feature**   | **Integration**        | `feature-integration`      |
 | **Feature**   | **Interface**          | `feature-interface`        |
 | **Feature**   | **Other**              | `feature-other`            |
-| **Feature**   | **Workflow**           | `feature-workflow`         |
+| **Feature**   | **Optimization**       | `feature-optimization`     |
 | **Task**      | **Cleanup**            | `task-cleanup`             |
 | **Task**      | **Config**             | `task-config`              |
 | **Task**      | **Documentation**      | `task-documentation`       |
 | **Task**      | **Other**              | `task-other`               |
 | **Task**      | **Script**             | `task-script`              |
 | **Task**      | **Workflow**           | `task-workflow`            |
-| **Test**      | **Unit**               | `test-unit`                |
-| **Test**      | **Integration**        | `test-integration`         |
-| **Test**      | **System**             | `test-system`              |
+| **Test**      | **Automation**         | `test-automation`          |
 | **Test**      | **Framework**          | `test-framework`           |
-| **Test**      | **Performance**        | `test-performance`         |
+| **Test**      | **Integration**        | `test-integration`         |
 | **Test**      | **Other**              | `test-other`               |
+| **Test**      | **System**             | `test-system`              |
+| **Test**      | **Unit**               | `test-unit`                |
 
 ---
 
