@@ -17,9 +17,10 @@ CHRP-<numéro> : <Résumé descriptif court en français>
 CHRP-8 : Ajouter le flux d’authentification utilisateur
 CHRP-42 : Corriger l'erreur à la connexion sur saisie invalide
 CHRP-15 : Mettre à jour la documentation du projet
+CHRP-23 : Ajouter des tests d'intégration
 ~~~
 
-**Type d’issue :** Sélectionner le template approprié (Feature Request, Bug Report, Task Record).
+**Type d’issue :** Sélectionner le template approprié (Feature Request, Bug Report, Task Record, Test Review).
 
 **Contenu :** Fournir une description détaillée, un objectif clair, les étapes pour reproduire ou implémenter, et les critères d’acceptation selon le template.
 
@@ -28,7 +29,7 @@ CHRP-15 : Mettre à jour la documentation du projet
 ## 2. Création et nommage de la branche  
 **Objectif :** Développer la fonctionnalité, corriger un bug ou effectuer une tâche de manière isolée.
 
-**Nommage :** Le nom de la branche reprend l’identifiant de l’issue (en anglais, sans espaces ni deux-points), suivi d’un suffixe décrivant la tâche, en minuscules avec tirets. Un préfixe type (feature/, bugfix/, task/) est optionnel mais recommandé.
+**Nommage :** Le nom de la branche reprend l’identifiant de l’issue (en anglais, sans espaces ni deux-points), suivi d’un suffixe décrivant la tâche, en minuscules avec tirets. Un préfixe type (feature/, bugfix/, task/, test/) est optionnel mais recommandé.
 
 - **Format :**
 
@@ -42,6 +43,7 @@ CHRP-<numéro>-<description-courte>
 CHRP-8-authentication-flow
 CHRP-42-login-crash
 CHRP-15-update-doc
+CHRP-23-add-integration-tests
 ~~~
 
 - **Avec préfixe optionnel :**
@@ -50,6 +52,7 @@ CHRP-15-update-doc
 feature/CHRP-8-authentication-flow
 bugfix/CHRP-42-login-crash
 task/CHRP-15-update-doc
+test/CHRP-23-add-integration-tests
 ~~~
 
 ---
@@ -69,6 +72,7 @@ git commit -m "<résumé descriptif court en anglais>"
 git commit -m "add user authentication flow"
 git commit -m "fix login crash on invalid input"
 git commit -m "update project documentation"
+git commit -m "add integration tests"
 ~~~
 
 - **Avec ID optionnel :**  
@@ -78,13 +82,14 @@ Il est possible, si nécessaire, d’inclure l’ID de l’issue au début du me
 git commit -m "CHRP-8 : add user authentication flow"
 git commit -m "CHRP-42 : fix login crash on invalid input"
 git commit -m "CHRP-15 : update project documentation"
+git commit -m "CHRP-23 : add integration tests"
 ~~~
 
 Pousser ensuite la branche vers le dépôt distant.
 
 ---
 
-## 4. Création de la Pull Request (PR)
+## 4. Création de la Pull Request (PR)  
 **Nommage :** Utiliser un format avec crochets autour de l’identifiant, en anglais, pour différencier la PR de l’issue et faciliter la reconnaissance.
 
 - **Format :**
@@ -99,6 +104,7 @@ Pousser ensuite la branche vers le dépôt distant.
 [CHRP-8] : add user authentication flow
 [CHRP-42] : fix login crash on invalid input
 [CHRP-15] : update project documentation
+[CHRP-23] : add integration tests
 ~~~
 
 **Description :**  
@@ -132,7 +138,7 @@ git push origin --delete feature/CHRP-8-authentication-flow
 
 ## 7. Fermeture de l’Issue dans le Kanban (section Done)  
 - Une fois la PR validée et fusionnée, faire toutes les vérifications (tests, documentation, déploiement) avant de fermer l’Issue.  
-- Ensuite, fermer l'Issue en déplacant manuellement l'item correspondant dans la colonne **Done** du tableau Kanban.
+- Ensuite, fermer l'Issue en déplaçant manuellement l'item correspondant dans la colonne **Done** du tableau Kanban.
 
 ---
 
