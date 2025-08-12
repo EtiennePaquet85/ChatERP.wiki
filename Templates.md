@@ -101,7 +101,7 @@ Chaque combinaison **Type** - **Catégorie** possède un label GitHub attitré, 
 | **Test**      | **Automation**         | `test-automation`          |
 | **Test**      | **Integration**        | `test-integration`         |
 | **Test**      | **Maintenance**        | `test-maintenance`         |
-| **Test**      | **Other**              | `test-other`               |
+| **Test**      | **Tools**              | `test-tools`               |
 | **Test**      | **System**             | `test-system`              |
 | **Test**      | **Unit**               | `test-unit`                |
 
