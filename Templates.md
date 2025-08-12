@@ -46,14 +46,14 @@ Le template **Task Record** doit être utilisé pour des tâches diverses liées
 
 ### Catégories de Task
 
-| **Catégorie**        | Description                                                     | Exemple                                                       |
-|----------------------|-----------------------------------------------------------------|---------------------------------------------------------------|
-| **Cleanup**          | Nettoyage, suppression de code ou fichiers obsolètes.           | Suppression de fichiers inutilisés ou refactoring léger.      |
-| **Config**           | Modifications de configuration technique ou environnementale.   | Mise à jour du fichier `.gitignore` ou Docker Compose.        |
-| **Documentation**    | Rédaction, mise à jour ou correction de la documentation.       | Mise à jour du fichier `README.md`, de procédures ou guides.  |
-| **Other**            | Tâches générales non couvertes par d’autres catégories.         | Organisation de fichiers divers.                              |
-| **Tools**            | Outils, scripts ou programmes utilitaires liés au projet.       | Scripts de migration de données ou générateurs de fichiers.                          |
-| **Workflow**         | Modifications des processus, automatisation, templates, règles. | Mise à jour des templates ou du fichier `CODEOWNERS`.         |
+| **Catégorie**     | Description                                                     | Exemple                                                      |
+|-------------------|-----------------------------------------------------------------|--------------------------------------------------------------|
+| **Cleanup**       | Nettoyage, suppression de code ou fichiers obsolètes.           | Suppression de fichiers inutilisés ou refactoring léger.     |
+| **Config**        | Modifications de configuration technique ou environnementale.   | Mise à jour du fichier `.gitignore` ou Docker Compose.       |
+| **Documentation** | Rédaction, mise à jour ou correction de la documentation.       | Mise à jour du fichier `README.md`, de procédures ou guides. |
+| **Other**         | Tâches générales non couvertes par d’autres catégories.         | Organisation de fichiers divers.                             |
+| **Tools**         | Outils, scripts ou programmes utilitaires liés au projet.       | Scripts de migration de données ou générateurs de fichiers.  |
+| **Workflow**      | Modifications des processus, automatisation, templates, règles. | Mise à jour des templates ou du fichier `CODEOWNERS`.        |
 
 ---
 
