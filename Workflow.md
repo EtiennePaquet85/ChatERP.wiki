@@ -15,7 +15,7 @@ CHRP-<numéro> : <Résumé descriptif court en français>
 
 ~~~
 CHRP-8 : Ajouter le flux d’authentification utilisateur
-CHRP-42 : Corriger l'erreur à la connexion sur saisie invalide
+CHRP-12 : Corriger l'erreur à la connexion sur saisie invalide
 CHRP-15 : Mettre à jour la documentation du projet
 CHRP-23 : Ajouter des tests d'intégration
 ~~~
@@ -41,7 +41,7 @@ CHRP-<numéro>-<description-courte>
 
 ~~~
 CHRP-8-authentication-flow
-CHRP-42-login-crash
+CHRP-12-login-crash
 CHRP-15-update-doc
 CHRP-23-add-integration-tests
 ~~~
@@ -50,7 +50,7 @@ CHRP-23-add-integration-tests
 
 ~~~
 feature/CHRP-8-authentication-flow
-bugfix/CHRP-42-login-crash
+bugfix/CHRP-12-login-crash
 task/CHRP-15-update-doc
 test/CHRP-23-add-integration-tests
 ~~~
@@ -80,7 +80,7 @@ Il est possible, si nécessaire, d’inclure l’ID de l’issue au début du me
 
 ~~~
 git commit -m "CHRP-8 : add user authentication flow"
-git commit -m "CHRP-42 : fix login crash on invalid input"
+git commit -m "CHRP-12 : fix login crash on invalid input"
 git commit -m "CHRP-15 : update project documentation"
 git commit -m "CHRP-23 : add integration tests"
 ~~~
@@ -102,7 +102,7 @@ Pousser ensuite la branche vers le dépôt distant.
 
 ~~~
 [CHRP-8] : add user authentication flow
-[CHRP-42] : fix login crash on invalid input
+[CHRP-12] : fix login crash on invalid input
 [CHRP-15] : update project documentation
 [CHRP-23] : add integration tests
 ~~~
