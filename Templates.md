@@ -35,8 +35,8 @@ Le template **Feature Request** est destiné à proposer de nouvelles fonctionna
 | **Functionality**    | Ajout ou amélioration majeure d’une fonctionnalité.        | Ajout d’un module de gestion des congés.     |
 | **Infrastructure**   | Changements liés à l’infrastructure, déploiement, CI/CD.   | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
 | **Interface**        | Amélioration de l’expérience utilisateur ou de l’interface.| Refonte du formulaire d’entrée utilisateur.  |
-| **Other**            | Nouvelles fonctionnalités générales non couvertes ailleurs.| Idée de fonctionnalité hors des catégories définies. |
 | **Optimization**     | Amélioration des processus ou de la performance fonctionnelle| Optimisation du temps de chargement d’une page. |
+| **Other**            | Nouvelles fonctionnalités générales non couvertes ailleurs.| Idée de fonctionnalité hors des catégories définies. |
 
 ---
 
@@ -90,8 +90,8 @@ Chaque combinaison **Type** - **Catégorie** possède un label GitHub attitré, 
 | **Feature**   | **Functionality**      | `feature-functionality`    |
 | **Feature**   | **Infrastructure**     | `feature-infrastructure`   |
 | **Feature**   | **Interface**          | `feature-interface`        |
-| **Feature**   | **Other**              | `feature-other`            |
 | **Feature**   | **Optimization**       | `feature-optimization`     |
+| **Feature**   | **Other**              | `feature-other`            |
 | **Task**      | **Cleanup**            | `task-cleanup`             |
 | **Task**      | **Config**             | `task-config`              |
 | **Task**      | **Documentation**      | `task-documentation`       |
