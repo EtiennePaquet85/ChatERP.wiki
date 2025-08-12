@@ -52,7 +52,7 @@ Le template **Task Record** doit être utilisé pour des tâches diverses liées
 | **Config**           | Modifications de configuration technique ou environnementale.   | Mise à jour du fichier `.gitignore` ou Docker Compose.        |
 | **Documentation**    | Rédaction, mise à jour ou correction de la documentation.       | Mise à jour du fichier `README.md`, de procédures ou guides.  |
 | **Other**            | Tâches générales non couvertes par d’autres catégories.         | Organisation de fichiers divers.                              |
-| **Script**           | Scripts ou automatisations liées au projet.                     | Script de migration de données.                               |
+| **Tools**            | Outils, scripts ou programmes utilitaires liés au projet.       | Scripts de migration de données ou générateurs de fichiers.                          |
 | **Workflow**         | Modifications des processus, automatisation, templates, règles. | Mise à jour des templates ou du fichier `CODEOWNERS`.         |
 
 ---
