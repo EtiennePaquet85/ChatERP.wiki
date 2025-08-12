@@ -86,9 +86,9 @@ Chaque combinaison **Type** - **Catégorie** possède un label GitHub attitré, 
 | **Bug**       | **Other**              | `bug-other`                |
 | **Bug**       | **Performance**        | `bug-performance`          |
 | **Bug**       | **Security**           | `bug-security`             |
-| **Feature**   | **Compatibility**      | `feature-compatibility`    |
+| **Feature**   | **Deployment**         | `feature-deployment`       |
 | **Feature**   | **Functionality**      | `feature-functionality`    |
-| **Feature**   | **Infrastructure**     | `feature-infrastructure`   |
+| **Feature**   | **Localization**       | `feature-localization`     |
 | **Feature**   | **Interface**          | `feature-interface`        |
 | **Feature**   | **Optimization**       | `feature-optimization`     |
 | **Feature**   | **Other**              | `feature-other`            |
