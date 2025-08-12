@@ -31,10 +31,10 @@ Le template **Feature Request** est destiné à proposer de nouvelles fonctionna
 
 | **Catégorie**      | Description                                                   | Exemple                                      |
 |--------------------|---------------------------------------------------------------|----------------------------------------------|
-| **Deployment**     | Mise en place du déploiement sur différentes plateformes.     | Déploiement via Docker Compose, configuration Render. |
+| **Deployment**     | Gestion des environnements, déploiement et pipelines CI/CD.   | Déploiement via Docker Compose, configuration Render. |
 | **Functionality**  | Ajout ou amélioration majeure d’une fonctionnalité.           | Ajout d’un module de gestion des congés.     |
-| **Infrastructure** | Changements liés à l’infrastructure, déploiement, CI/CD.      | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
 | **Interface**      | Amélioration de l’expérience utilisateur ou de l’interface.   | Refonte du formulaire d’entrée utilisateur.  |
+| **Localization**   | Adaptation linguistique et culturelle pour différents marchés.| Ajout du support multilingue, formats régionaux. |
 | **Optimization**   | Amélioration des processus ou de la performance fonctionnelle.| Optimisation du temps de chargement d’une page. |
 | **Other**          | Nouvelles fonctionnalités générales non couvertes ailleurs.   | Idée de fonctionnalité hors des catégories définies. |
 
