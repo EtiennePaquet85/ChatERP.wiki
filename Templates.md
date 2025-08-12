@@ -29,14 +29,14 @@ Le template **Feature Request** est destiné à proposer de nouvelles fonctionna
 
 ### Catégories de Feature
 
-| **Catégorie**        | Description                                                | Exemple                                      |
-|----------------------|------------------------------------------------------------|----------------------------------------------|
-| **Compatibility**    | Support ou amélioration de la compatibilité avec plateformes, navigateurs, versions, appareils. | Adaptation à un nouveau navigateur ou OS.    |
-| **Functionality**    | Ajout ou amélioration majeure d’une fonctionnalité.        | Ajout d’un module de gestion des congés.     |
-| **Infrastructure**   | Changements liés à l’infrastructure, déploiement, CI/CD.   | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
-| **Interface**        | Amélioration de l’expérience utilisateur ou de l’interface.| Refonte du formulaire d’entrée utilisateur.  |
-| **Optimization**     | Amélioration des processus ou de la performance fonctionnelle| Optimisation du temps de chargement d’une page. |
-| **Other**            | Nouvelles fonctionnalités générales non couvertes ailleurs.| Idée de fonctionnalité hors des catégories définies. |
+| **Catégorie**      | Description                                                   | Exemple                                      |
+|--------------------|---------------------------------------------------------------|----------------------------------------------|
+| **Compatibility**  | Support ou amélioration de la compatibilité avec plateformes, navigateurs, versions, appareils. | Adaptation à un nouveau navigateur ou OS.    |
+| **Functionality**  | Ajout ou amélioration majeure d’une fonctionnalité.           | Ajout d’un module de gestion des congés.     |
+| **Infrastructure** | Changements liés à l’infrastructure, déploiement, CI/CD.      | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
+| **Interface**      | Amélioration de l’expérience utilisateur ou de l’interface.   | Refonte du formulaire d’entrée utilisateur.  |
+| **Optimization**   | Amélioration des processus ou de la performance fonctionnelle.| Optimisation du temps de chargement d’une page. |
+| **Other**          | Nouvelles fonctionnalités générales non couvertes ailleurs.   | Idée de fonctionnalité hors des catégories définies. |
 
 ---
 
@@ -65,12 +65,12 @@ Le template **Test Review** est utilisé pour les demandes liées à la qualité
 
 | **Catégorie**   | Description                                                           | Exemple                                                    |
 |-----------------|-----------------------------------------------------------------------|------------------------------------------------------------|
-| **Automation**  | Mise en place ou amélioration des automatismes de tests               | Automatisation des suites de tests, CI des tests.          |
-| **Integration** | Tests d’intégration entre composants, contribuant à la couverture     | Test API + base de données.                                |
-| **Maintenance** | Maintenance des tests automatisés                                     | Correction de tests cassés, suppression de tests obsolètes.|
-| **Other**       | Autres demandes liées aux tests                                       | Stabilisation des tests intermittents.                     |
-| **System**      | Tests système ou bout en bout intégrés                                | Scénario complet dans l’interface utilisateur.             |
-| **Unit**        | Tests unitaires sur fonctions ou classes, contribuant à la couverture | Tests sur la validation d'un modèle.                       |
+| **Automation**  | Mise en place ou amélioration des automatismes de tests.               | Automatisation des suites de tests, CI des tests.          |
+| **Integration** | Tests d’intégration entre composants, contribuant à la couverture.     | Test API + base de données.                                |
+| **Maintenance** | Maintenance des tests automatisés.                                     | Correction de tests cassés, suppression de tests obsolètes.|
+| **Other**       | Autres demandes liées aux tests.                                       | Stabilisation des tests intermittents.                     |
+| **System**      | Tests système ou bout en bout intégrés.                               | Scénario complet dans l’interface utilisateur.             |
+| **Unit**        | Tests unitaires sur fonctions ou classes, contribuant à la couverture. | Tests sur la validation d'un modèle.                       |
 
 ---
 
