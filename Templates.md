@@ -49,7 +49,7 @@ Le template **Task Record** doit être utilisé pour des tâches diverses liées
 | **Catégorie**     | Description                                                     | Exemple                                                      |
 |-------------------|-----------------------------------------------------------------|--------------------------------------------------------------|
 | **Cleanup**       | Nettoyage, suppression de code ou fichiers obsolètes.           | Suppression de fichiers inutilisés ou refactoring léger.     |
-| **Config**        | Modifications de configuration technique ou environnementale.   | Mise à jour du fichier `.gitignore` ou Docker Compose.       |
+| **Configuration** | Modifications de configuration technique ou environnementale.   | Mise à jour du fichier `.gitignore` ou Docker Compose.       |
 | **Documentation** | Rédaction, mise à jour ou correction de la documentation.       | Mise à jour du fichier `README.md`, de procédures ou guides. |
 | **Other**         | Tâches diverses non couvertes par d’autres catégories.          | Organisation de fichiers divers.                             |
 | **Tools**         | Outils, scripts ou programmes utilitaires liés au projet.       | Scripts de migration de données ou générateurs de fichiers.  |
@@ -93,7 +93,7 @@ Chaque combinaison **Type** - **Catégorie** possède un label GitHub attitré, 
 | **Feature**   | **Optimization**       | `feature-optimization`     |
 | **Feature**   | **Other**              | `feature-other`            |
 | **Task**      | **Cleanup**            | `task-cleanup`             |
-| **Task**      | **Config**             | `task-config`              |
+| **Task**      | **Configuration**      | `task-configuration`       |
 | **Task**      | **Documentation**      | `task-documentation`       |
 | **Task**      | **Other**              | `task-other`               |
 | **Task**      | **Tools**              | `task-tools`               |
