@@ -96,12 +96,12 @@ Chaque combinaison **Type** - **Catégorie** possède un label GitHub attitré, 
 | **Task**      | **Config**             | `task-config`              |
 | **Task**      | **Documentation**      | `task-documentation`       |
 | **Task**      | **Other**              | `task-other`               |
-| **Task**      | **Script**             | `task-script`              |
+| **Task**      | **Tools**              | `task-tools`               |
 | **Task**      | **Workflow**           | `task-workflow`            |
 | **Test**      | **Automation**         | `test-automation`          |
 | **Test**      | **Integration**        | `test-integration`         |
 | **Test**      | **Maintenance**        | `test-maintenance`         |
-| **Test**      | **Tools**              | `test-tools`               |
+| **Test**      | **Other**              | `test-other`               |
 | **Test**      | **System**             | `test-system`              |
 | **Test**      | **Unit**               | `test-unit`                |
 
