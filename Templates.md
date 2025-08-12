@@ -63,13 +63,13 @@ Le template **Test Review** est utilisé pour les demandes liées à la qualité
 
 ### Catégories de Test
 
-| **Catégorie**   | Description                                                           | Exemple                                                    |
-|-----------------|-----------------------------------------------------------------------|------------------------------------------------------------|
-| **Automation**  | Mise en place ou amélioration des automatismes de tests.               | Automatisation des suites de tests, CI des tests.          |
+| **Catégorie**   | Description                                                            | Exemple                                                    |
+|-----------------|------------------------------------------------------------------------|------------------------------------------------------------|
+| **Automation**  | Ajout ou amélioration de tests automatisés et scripts d'exécution.     | Script pour lancer tous les tests unitaires.               | 
 | **Integration** | Tests d’intégration entre composants, contribuant à la couverture.     | Test API + base de données.                                |
 | **Maintenance** | Maintenance des tests automatisés.                                     | Correction de tests cassés, suppression de tests obsolètes.|
 | **Other**       | Autres demandes liées aux tests.                                       | Stabilisation des tests intermittents.                     |
-| **System**      | Tests système ou bout en bout intégrés.                               | Scénario complet dans l’interface utilisateur.             |
+| **System**      | Tests système ou bout en bout intégrés.                                | Scénario complet dans l’interface utilisateur.             |
 | **Unit**        | Tests unitaires sur fonctions ou classes, contribuant à la couverture. | Tests sur la validation d'un modèle.                       |
 
 ---
