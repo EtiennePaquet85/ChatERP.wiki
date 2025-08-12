@@ -31,7 +31,7 @@ Le template **Feature Request** est destiné à proposer de nouvelles fonctionna
 
 | **Catégorie**      | Description                                                   | Exemple                                      |
 |--------------------|---------------------------------------------------------------|----------------------------------------------|
-| **Compatibility**  | Support ou amélioration de la compatibilité avec plateformes, navigateurs, versions, appareils. | Adaptation à un nouveau navigateur ou OS.    |
+| **Deployment**     | Mise en place du déploiement sur différentes plateformes.     | Déploiement via Docker Compose, configuration Render. |
 | **Functionality**  | Ajout ou amélioration majeure d’une fonctionnalité.           | Ajout d’un module de gestion des congés.     |
 | **Infrastructure** | Changements liés à l’infrastructure, déploiement, CI/CD.      | Modification des pipelines CI/CD ou du fichier `render.yaml`. |
 | **Interface**      | Amélioration de l’expérience utilisateur ou de l’interface.   | Refonte du formulaire d’entrée utilisateur.  |
