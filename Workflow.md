@@ -27,7 +27,7 @@ CHRP-23 : Ajouter des tests d'intégration
 ## 2. Création et nommage de la branche  
 **Objectif :** Corriger un bug, développer une fonctionnalité, exécuter une tâche ou implémenter un test de manière isolée.
 
-**Nommage :** Le nom de la branche reprend l’identifiant de l’issue (en anglais, sans espaces ni deux-points), suivi d’un suffixe décrivant la tâche, en minuscules avec tirets. Un préfixe type (feature/, bugfix/, task/, test/) est optionnel mais recommandé, pour indiquer clairement le type d'issue.
+**Nommage :** Le nom de la branche reprend l’identifiant de l’issue (en anglais, sans espaces ni deux-points), suivi d’un suffixe décrivant la tâche, en minuscules avec tirets. Un préfixe type (bugfix/, feature/, task/, test/) est optionnel mais recommandé, pour indiquer clairement le type d'issue.
 
 - **Format :**  
 ~~~
