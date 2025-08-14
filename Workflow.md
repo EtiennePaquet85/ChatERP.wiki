@@ -12,9 +12,9 @@ CHRP-<numéro> : <Résumé descriptif court en français>
 
 - **Exemples :**  
 ~~~
-CHRP-8 : Ajouter le flux d’authentification utilisateur
-CHRP-12 : Corriger l'erreur à la connexion sur saisie invalide
-CHRP-15 : Mettre à jour la documentation du projet
+CHRP-11 : Corriger l'erreur à la connexion sur saisie invalide
+CHRP-15 : Ajouter le flux d’authentification utilisateur
+CHRP-19 : Mettre à jour la documentation du projet
 CHRP-23 : Ajouter des tests d'intégration
 ~~~
 
@@ -27,7 +27,7 @@ CHRP-23 : Ajouter des tests d'intégration
 ## 2. Création et nommage de la branche  
 **Objectif :** Corriger un bug, développer une fonctionnalité, exécuter une tâche ou implémenter un test de manière isolée.
 
-**Nommage :** Le nom de la branche reprend l’identifiant de l’issue (en anglais, sans espaces ni deux-points), suivi d’un suffixe décrivant la tâche, en minuscules avec tirets. Un préfixe type (bugfix/, feature/, task/, test/) est optionnel mais recommandé, pour indiquer clairement le type d'issue.
+**Nommage :** Le nom de la branche reprend l’identifiant de l’issue (en anglais, sans espaces ni deux-points), suivi d’un suffixe décrivant la tâche, en minuscules avec tirets. Un préfixe type (feature/, bugfix/, task/, test/) est optionnel mais recommandé, pour indiquer clairement le type d'issue.
 
 - **Format :**  
 ~~~
@@ -36,17 +36,17 @@ git checkout -b CHRP-<numéro>-<description-courte>
 
 - **Exemples :**  
 ~~~
-git checkout -b CHRP-8-authentication-flow
-git checkout -b CHRP-12-login-crash
-git checkout -b CHRP-15-update-doc
+git checkout -b CHRP-11-login-crash
+git checkout -b CHRP-15-authentication-flow
+git checkout -b CHRP-19-update-projet-doc
 git checkout -b CHRP-23-add-integration-tests
 ~~~
 
 - **Exemples avec préfixe (optionnel) :**  
 ~~~
-git checkout -b feature/CHRP-8-authentication-flow
-git checkout -b bugfix/CHRP-12-login-crash
-git checkout -b task/CHRP-15-update-doc
+git checkout -b bugfix/CHRP-11-login-crash
+git checkout -b feature/CHRP-15-authentication-flow
+git checkout -b task/CHRP-19-update-projet-doc
 git checkout -b test/CHRP-23-add-integration-tests
 ~~~
 
@@ -69,17 +69,17 @@ git commit -m "<résumé descriptif court en anglais>"
 
 - **Exemples :**  
 ~~~
-git commit -m "add user authentication flow"
 git commit -m "fix login crash on invalid input"
+git commit -m "add user authentication flow"
 git commit -m "update project documentation"
 git commit -m "add integration tests"
 ~~~
 
 - **Exemples avec ID (optionnel) :**  
 ~~~
-git commit -m "CHRP-8 : add user authentication flow"
-git commit -m "CHRP-12 : fix login crash on invalid input"
-git commit -m "CHRP-15 : update project documentation"
+git commit -m "CHRP-11 : fix login crash on invalid input"
+git commit -m "CHRP-15 : add user authentication flow"
+git commit -m "CHRP-19 : update project documentation"
 git commit -m "CHRP-23 : add integration tests"
 ~~~
 
@@ -98,7 +98,7 @@ git push                              # Mises à jour ultérieures
 
 - **Exemple :**  
 ~~~
-git push -u origin feature/CHRP-8-authentication-flow
+git push -u origin feature/CHRP-15-authentication-flow
 git push
 ~~~
 
@@ -116,9 +116,9 @@ git push
 
 - **Exemples :**  
 ~~~
-[CHRP-8] : add user authentication flow
-[CHRP-12] : fix login crash on invalid input
-[CHRP-15] : update project documentation
+[CHRP-11] : fix login crash on invalid input
+[CHRP-15] : add user authentication flow
+[CHRP-19] : update project documentation
 [CHRP-23] : add integration tests
 ~~~
 
@@ -157,8 +157,8 @@ git push origin --delete <nom-de-branche>   # Supprimer sur le dépôt distant (
 
 - **Exemple :**  
 ~~~
-git branch -d feature/CHRP-8-authentication-flow
-git push origin --delete feature/CHRP-8-authentication-flow
+git branch -d feature/CHRP-15-authentication-flow
+git push origin --delete feature/CHRP-15-authentication-flow
 ~~~
 
 ---
@@ -174,19 +174,19 @@ git push origin --delete feature/CHRP-8-authentication-flow
 
 ## Résumé visuel du workflow
 ~~~
-Issue créée (CHRP-8 : Ajouter le flux d’authentification utilisateur)
+Issue créée (CHRP-15 : Ajouter le flux d’authentification utilisateur)
        ↓
-Branche créée (git checkout -b feature/CHRP-8-authentication-flow)
+Branche créée (git checkout -b feature/CHRP-15-authentication-flow)
        ↓
 Travail et commits (git commit -m "add user authentication flow")
        ↓
-Push vers dépôt distant (git push -u origin feature/CHRP-8-authentication-flow)
+Push vers dépôt distant (git push -u origin feature/CHRP-15-authentication-flow)
        ↓
-PR ouverte ("[CHRP-8] : add user authentication flow")
+PR ouverte ("[CHRP-15] : add user authentication flow")
        ↓
 Revue, validation, fusion (merge PR via GitHub ou ligne de commande)
        ↓
-Branche supprimée (git branch -d feature/CHRP-8-authentication-flow)
+Branche supprimée (git branch -d feature/CHRP-15-authentication-flow)
        ↓
 Issue fermée manuellement dans Kanban (section Done)
 ~~~
